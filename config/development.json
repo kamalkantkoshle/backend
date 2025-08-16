@@ -1,0 +1,10 @@
+{
+    "name": "My Express App - Development",
+    "db": {
+        "host": "localhost",
+        "user": "root",
+        "port":"3306",
+        "password":"Kamal@2003",
+        "database": "satname_trust"
+    }
+}
